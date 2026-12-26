@@ -18,7 +18,7 @@
 
 ###
 
-<h3 align="left">💻 Technical Skills</h3>
+<h3 align="left">💻Technical Skills</h3>
 
 ###
 
@@ -53,6 +53,10 @@
 ###
 
 <br clear="both">
+
+<h3 align="left">🎖️Badges</h3>
+<a href="https://buildersof.tech/u/barnali722/?utm_source=readme"><img src="https://buildersof.tech/u/barnali722/badge.png" alt="#46 at TIU on GitHub. Builders of TIU, Techno India University" width="260"></a>
+
 
 <h3 align="left">🌐Social</h3>
 
